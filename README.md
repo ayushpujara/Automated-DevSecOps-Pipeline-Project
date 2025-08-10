@@ -73,7 +73,7 @@ Set up the following environment variables in Jenkins:
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/AryanKatariya/Devsecops-Project.git
+    git clone https://github.com/ayushpujara/Automated-DevSecOps-Pipeline-Project
     cd Devsecops-Project
     ```
 
