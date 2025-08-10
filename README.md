@@ -74,7 +74,7 @@ Set up the following environment variables in Jenkins:
 1. **Clone the repository**:
     ```bash
     git clone https://github.com/ayushpujara/Automated-DevSecOps-Pipeline-Project
-    cd Devsecops-Project
+    cd Automated-DevSecOps-Pipeline-Project
     ```
 
 2. **Setup Jenkins**:
